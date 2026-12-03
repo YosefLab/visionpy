@@ -9,7 +9,10 @@
 [link-tests]: https://github.com/yoseflab/visionpy/actions/workflows/test.yml
 [badge-docs]: https://img.shields.io/readthedocs/visionpy
 
-NOTE: THIS PACKAGE IS UNDER ACTIVE DEVELOPMENT AND IS NOT YET READY FOR USE.
+> [!NOTE]
+> This VisionPy package is no longer actively maintained here. An enhanced, actively maintained implementation of Vision is now part of [scviva-tools](https://docs.scviva-tools.org/), the spatial companion package of scvi-tools, as `scviva.tools.vision` (`pip install scviva-tools`).
+> It computes gene signature scoring and graph autocorrelation (with optional GPU acceleration), making it substantially faster on large datasets.
+> See the [VISION on the Visium mouse colon dataset tutorial](https://docs.scviva-tools.org/en/latest/tutorials/Vision_tutorial.html) for an end-to-end example.
 
 This is a Python port of the VISION [R package](https://github.com/yoseflab/vision). VISION aids in the interpretation of single-cell RNA-seq (scRNA-seq) data by selecting for gene signatures which describe coordinated variation between cells. While the software only requires an expression matrix and a signature library (available in online databases), it is also designed to integrate into existing scRNA-seq analysis pipelines by taking advantage of precomputed dimensionality reductions, trajectory inferences or clustering results. The results of this analysis are made available through a dynamic web-app which can be shared with collaborators without requiring them to install any additional software.
 
